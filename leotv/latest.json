@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "0.61.0",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.61.0.apk",
-  "changelog": "• TV en Vivo anti-dummies: Botón y atajo hacia la izquierda para Pantalla Completa inmediato\n• Solución total al error HTTP 403 (Acceso denegado) en pantalla completa con inyección de cabeceras\n• Eliminación del bloqueo del engranaje de opciones en pantalla completa al cambiar de canal (Zapping fluido arriba/abajo)\n• 5 listas IPTV verificadas integradas en las categorías de TV en vivo (España VIP, DAZN LaLiga, El Matemático, Dejate de Mamadas, SuperX y BirdKick)\n• Canales deportivos prémium verificados en vivo (DAZN LaLiga HD, Movistar+, DAZN F1, Copa del Rey)\n• Corrección de fuentes y enlaces en eventos deportivos en directo",
+  "versionCode": 65,
+  "versionName": "0.63.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.63.0.apk",
+  "changelog": "• Eliminación definitiva del bucle de cartel 'Conectando con señal deportiva': prevención de recursión y sustitución de avisos del sistema por indicadores internos del reproductor\n• Cartelera y Estrenos 2024-2026 actualizados con títulos reales y posters oficiales en HD (Gladiador II, Deadpool & Wolverine, IntensaMente 2, Alien: Romulus, Duna 2, Moana 2, Wicked, El Pingüino, Fallout, Shōgun, El juego del calamar T2, The Last of Us T2)\n• Señales deportivas en directo vinculadas a streams IPTV VIP verificados (TyC Sports, ESPN Premium, TNT Sports, Fox Sports 1-3, DSports, DAZN LaLiga) con reproducción instantánea\n• Mapeo directo y automático en eventos deportivos para evitar resolvers web lentos o caídos",
   "mandatory": false
 }
