@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "0.64.0",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.64.0.apk",
-  "changelog": "• Nueva vista de Series y Películas estilo Vyse TV: Banner panorámico cinemático con backdrop y degradé oscuro para una visualización premium en TV y móviles\n• Corrección de nombres de capítulos: se elimina el texto '1. null' por numeración limpia y sinopsis en español\n• Paginación infinita y continua en 'Ver más' de todas las categorías (Series Turcas, Doramas Coreanos, Series Latinas, Acción, Terror, Ciencia Ficción, Comedia, Romance, Recitales y Estrenos 2024-2026)\n• Desbloqueo de más de 2.000 títulos adicionales en cada categoría con TMDB v3 verificado y botón directo de carga de páginas",
+  "versionCode": 67,
+  "versionName": "0.65.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.65.0.apk",
+  "changelog": "• Preservación exacta de posición de scroll y foco: al abrir la ficha de una película o serie y presionar 'Volver' o ATRÁS en el control remoto, la app te devuelve exactamente al mismo lugar y con el foco en el título que estabas viendo, tanto en el Home como en la grilla de 'Ver más'\n• Menú interactivo '⚠️ Categoría incorrecta': permite reportar títulos mal clasificados (series turcas, doramas, animación o contenidos adultos en infantil) y los oculta automáticamente de las listas locales\n• Filtrado en tiempo real de títulos reportados en todos los carruseles y grillas multidimensionales",
   "mandatory": false
 }
