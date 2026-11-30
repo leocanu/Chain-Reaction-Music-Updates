@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "0.63.0",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.63.0.apk",
-  "changelog": "• Eliminación definitiva del bucle de cartel 'Conectando con señal deportiva': prevención de recursión y sustitución de avisos del sistema por indicadores internos del reproductor\n• Cartelera y Estrenos 2024-2026 actualizados con títulos reales y posters oficiales en HD (Gladiador II, Deadpool & Wolverine, IntensaMente 2, Alien: Romulus, Duna 2, Moana 2, Wicked, El Pingüino, Fallout, Shōgun, El juego del calamar T2, The Last of Us T2)\n• Señales deportivas en directo vinculadas a streams IPTV VIP verificados (TyC Sports, ESPN Premium, TNT Sports, Fox Sports 1-3, DSports, DAZN LaLiga) con reproducción instantánea\n• Mapeo directo y automático en eventos deportivos para evitar resolvers web lentos o caídos",
+  "versionCode": 66,
+  "versionName": "0.64.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.64.0.apk",
+  "changelog": "• Nueva vista de Series y Películas estilo Vyse TV: Banner panorámico cinemático con backdrop y degradé oscuro para una visualización premium en TV y móviles\n• Corrección de nombres de capítulos: se elimina el texto '1. null' por numeración limpia y sinopsis en español\n• Paginación infinita y continua en 'Ver más' de todas las categorías (Series Turcas, Doramas Coreanos, Series Latinas, Acción, Terror, Ciencia Ficción, Comedia, Romance, Recitales y Estrenos 2024-2026)\n• Desbloqueo de más de 2.000 títulos adicionales en cada categoría con TMDB v3 verificado y botón directo de carga de páginas",
   "mandatory": false
 }
