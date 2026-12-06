@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "0.70.1",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.70.1.apk",
-  "changelog": "• Señales en vivo de C5N y A24 (Argentina) actualizadas y verificadas en formato HLS con respaldo activo\n• Canales de España VIP & DAZN y El Matemático migrados a HLS (.m3u8) con respaldo automático si el servidor devuelve HTTP 406 (límite de conexiones)\n• Liberación limpia del reproductor de vista previa y reducción del buffer en TV en vivo para evitar saturación de MediaCodec, cierres de app y reinicios en Google TV",
+  "versionCode": 74,
+  "versionName": "0.70.2",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.70.2.apk",
+  "changelog": "• Corrección para Ranma 1/2 (1989 y 2024) y animes con títulos japoneses o fracciones (½ / 1/2): detección automática como anime, búsqueda normalizada en LatAnime, TioAnime, JKAnime y AnimeAV1, y soporte para servidores data-player (Base64) y uqload.ws\n• Incluye todas las mejoras de v0.70.1 (C5N/A24 HLS, España VIP & DAZN HLS, liberación limpia de reproductor en Google TV y manejo de HTTP 406)",
   "mandatory": false
 }
