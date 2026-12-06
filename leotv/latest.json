@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "0.70.3",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.70.3.apk",
-  "changelog": "• Corrección de navegación D-Pad en el reproductor: al abrir la barra de opciones (Subtítulos, Calidad, Servidor, Abrir en VLC, Aspecto, Descargar, Rotar), las flechas Izquierda/Derecha ahora permiten moverse entre todos los botones en lugar de adelantar/retroceder el video\n• Incluye todas las mejoras de v0.70.2 (Ranma 1/2 y animes, C5N/A24 HLS, España VIP & DAZN HLS y estabilidad en Google TV)",
+  "versionCode": 76,
+  "versionName": "0.71.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.71.0.apk",
+  "changelog": "• Nueva sección '🕒 Reproducidos recientemente' en la barra lateral: muestra todo lo que viste (título, temporada/capítulo, fecha y el servidor exacto que usaste, como LatAnime, CineHax, etc.) y permite reabrirlo directo con un clic incluso después de actualizar la app\n• Incluye todas las mejoras de v0.70.3 (navegación D-Pad en barra de opciones, Ranma 1/2 y animes, C5N/A24 HLS, España VIP & DAZN HLS y estabilidad en Google TV)",
   "mandatory": false
 }
