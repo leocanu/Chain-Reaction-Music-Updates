@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "0.71.1",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.71.1.apk",
-  "changelog": "• Prioridad automática a Audio Latino y coincidencia de año (ej. Ranma 1/2 1989 vs 2024) al resolver capítulos en LatAnime y demás servidores\n• Incluye '🕒 Reproducidos recientemente' con servidor exacto y todas las mejoras de v0.71.0",
+  "versionCode": 78,
+  "versionName": "0.72.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.72.0.apk",
+  "changelog": "• Nueva ficha '📜 Histórico detallado' en la barra lateral (separada de Recientes): agrupa cada serie/anime/película y muestra en detalle todos los capítulos vistos (temporada, episodio, servidor exacto usado, estado Visto/En progreso y fecha), permitiendo reabrir cualquiera directo\n• Incluye todas las mejoras de v0.71.1 (prioridad automática a Audio Latino, Reproducidos recientemente, navegación D-Pad en reproductor y Ranma 1/2)",
   "mandatory": false
 }
