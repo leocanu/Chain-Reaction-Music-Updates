@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "0.69.0",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.69.0.apk",
-  "changelog": "• Personalización visual de Subtítulos con Vista Previa en Vivo (estilo Vyse TV): elegí idioma por defecto, tamaño de letra (18–40px), negrita, cursiva, color del texto y estilo de fondo desde Ajustes o directo en el reproductor\n• Carrusel de Tráilers Oficiales (YouTube+) y sección '✨ Más como esto · Títulos Similares' (TMDB Español) integrados dentro de cada ficha de película o serie\n• Auto-cambio inteligente de temporada al finalizar el último capítulo: si no existe el próximo episodio en la temporada actual, salta automáticamente a Temporada siguiente · Episodio 1",
+  "versionCode": 72,
+  "versionName": "0.70.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.70.0.apk",
+  "changelog": "• Señales en vivo de C5N y A24 (Argentina) actualizadas y verificadas en formato HLS con respaldo activo\n• Canales de España VIP & DAZN migrados de MPEG-TS crudo a HLS (.m3u8) con User-Agent compatible para evitar congelamientos\n• Liberación limpia del reproductor de vista previa y reducción del buffer en TV en vivo para evitar saturación de MediaCodec, cierres de app y reinicios en Google TV",
   "mandatory": false
 }
