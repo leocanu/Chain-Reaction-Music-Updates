@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "0.70.2",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.70.2.apk",
-  "changelog": "• Corrección para Ranma 1/2 (1989 y 2024) y animes con títulos japoneses o fracciones (½ / 1/2): detección automática como anime, búsqueda normalizada en LatAnime, TioAnime, JKAnime y AnimeAV1, y soporte para servidores data-player (Base64) y uqload.ws\n• Incluye todas las mejoras de v0.70.1 (C5N/A24 HLS, España VIP & DAZN HLS, liberación limpia de reproductor en Google TV y manejo de HTTP 406)",
+  "versionCode": 75,
+  "versionName": "0.70.3",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.70.3.apk",
+  "changelog": "• Corrección de navegación D-Pad en el reproductor: al abrir la barra de opciones (Subtítulos, Calidad, Servidor, Abrir en VLC, Aspecto, Descargar, Rotar), las flechas Izquierda/Derecha ahora permiten moverse entre todos los botones en lugar de adelantar/retroceder el video\n• Incluye todas las mejoras de v0.70.2 (Ranma 1/2 y animes, C5N/A24 HLS, España VIP & DAZN HLS y estabilidad en Google TV)",
   "mandatory": false
 }
