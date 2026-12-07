@@ -1,7 +1,7 @@
 {
-  "versionCode": 82,
-  "versionName": "0.72.4",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.72.4.apk",
-  "changelog": "• Menú lateral con scroll vertical suave: ahora podés bajar con el control remoto hasta el final y ver/seleccionar todos los íconos inferiores (Descargas, Actualizar, Catálogo y Ajustes) sin que se corten\n• Incluye señales de Favoritos/Viendo/Visto (v0.72.3), corrección de Continuar viendo, búsqueda por ID de TMDB y '📜 Histórico detallado'",
+  "versionCode": 83,
+  "versionName": "0.73.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.73.0.apk",
+  "changelog": "• Filtros por género activables/desactivables (Todas, Drama, Comedia, Acción, Suspenso, Romance, Terror, Sci-Fi, Animación) dentro de todas las expansiones de catálogos (como Series Turcas, Películas 2026, etc.)\n• Estrenos 2026 y Series Nuevas 2026 filtrados estrictamente a lanzamientos 2025–2026 con TMDB Discovery real (sin películas viejas)\n• Tapas reales en Conciertos en Vivo (YouTube+) y soporte de CineHDPlus para series turcas como Deha\n• Restauración exacta de posición vertical, horizontal y foco al volver desde una ficha en Búsqueda y Catálogos",
   "mandatory": false
 }
