@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "0.72.1",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.72.1.apk",
-  "changelog": "• Búsqueda directa por ID de TMDB en '🔍 Buscar y Explorar': podés escribir el número de ID (ej. 57706 para Ranma ½ 1989) y te abre la ficha exacta al instante\n• Incluye '📜 Histórico detallado', '🕒 Reproducidos recientemente' y prioridad automática a Audio Latino",
+  "versionCode": 80,
+  "versionName": "0.72.2",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.72.2.apk",
+  "changelog": "• Corrección en '▶ Continuar viendo': al tocar 'Ver todo' abría por error el catálogo general de películas de CineHax (216+ títulos) en lugar de tu Histórico real\n• Incluye búsqueda por ID de TMDB (ej. 57706 para Ranma ½ 1989), '📜 Histórico detallado', '🕒 Reproducidos recientemente' y prioridad automática a Audio Latino",
   "mandatory": false
 }
