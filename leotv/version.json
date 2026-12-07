@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "0.72.3",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.72.3.apk",
-  "changelog": "• Señales visuales en búsquedas y carátulas: muestra '❤️ FAV' si el título está en tus Favoritos, '▶ Viendo' (con tiempo o capítulos vistos) si ya lo estás mirando, y '✓ Visto' si ya lo viste\n• Incluye la corrección de '▶ Continuar viendo' (v0.72.2), búsqueda por ID de TMDB y '📜 Histórico detallado'",
+  "versionCode": 82,
+  "versionName": "0.72.4",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.72.4.apk",
+  "changelog": "• Menú lateral con scroll vertical suave: ahora podés bajar con el control remoto hasta el final y ver/seleccionar todos los íconos inferiores (Descargas, Actualizar, Catálogo y Ajustes) sin que se corten\n• Incluye señales de Favoritos/Viendo/Visto (v0.72.3), corrección de Continuar viendo, búsqueda por ID de TMDB y '📜 Histórico detallado'",
   "mandatory": false
 }
