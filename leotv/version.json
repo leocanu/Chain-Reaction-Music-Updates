@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "0.73.0",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.73.0.apk",
-  "changelog": "• Filtros por género activables/desactivables (Todas, Drama, Comedia, Acción, Suspenso, Romance, Terror, Sci-Fi, Animación) dentro de todas las expansiones de catálogos (como Series Turcas, Películas 2026, etc.)\n• Estrenos 2026 y Series Nuevas 2026 filtrados estrictamente a lanzamientos 2025–2026 con TMDB Discovery real (sin películas viejas)\n• Tapas reales en Conciertos en Vivo (YouTube+) y soporte de CineHDPlus para series turcas como Deha\n• Restauración exacta de posición vertical, horizontal y foco al volver desde una ficha en Búsqueda y Catálogos",
+  "versionCode": 84,
+  "versionName": "0.73.1",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.73.1.apk",
+  "changelog": "• Guía EPG en vivo para TDTChannels TV (https://www.tdtchannels.com/epg/TV.xml.gz) y listas M3U con url-tvg: muestra el programa actual, horario y siguiente programa debajo de cada canal\n• Incluye todas las mejoras de v0.73.0 (filtros por género, estrenos 2025–2026 reales, tapas de Conciertos y posición en Búsqueda)",
   "mandatory": false
 }
