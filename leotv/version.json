@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "0.73.1",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.73.1.apk",
-  "changelog": "• Guía EPG en vivo para TDTChannels TV (https://www.tdtchannels.com/epg/TV.xml.gz) y listas M3U con url-tvg: muestra el programa actual, horario y siguiente programa debajo de cada canal\n• Incluye todas las mejoras de v0.73.0 (filtros por género, estrenos 2025–2026 reales, tapas de Conciertos y posición en Búsqueda)",
+  "versionCode": 85,
+  "versionName": "0.74.0",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.0.apk",
+  "changelog": "• Nuevo botón '⏭ Saltar Intro' en Series y Anime: detecta tiempos exactos vía AniSkip (y +85s en series generales) para saltar la introducción con un clic\n• Colecciones especiales estilo Kino en '🔍 Buscar y Explorar': Universo Marvel (MCU), Saga Star Wars, Universo DC, Dragon Ball en Orden, Top Tendencias Streaming y Aclamadas por la Crítica\n• Incluye la interfaz renovada de TDTChannels/M3U (v0.73.1), filtros por género y Estrenos 2026 reales",
   "mandatory": false
 }
