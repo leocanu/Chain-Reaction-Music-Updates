@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "0.74.2",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.2.apk",
-  "changelog": "• Optimización de arranque en Android TV: difiere la carga de Inicio y precarga de portadas en segundo plano para evitar trabas durante el splash screen\n• Limita los carriles iniciales de Continuar viendo (20) y Favoritos (24) para mayor fluidez en TV\n• Incluye la corrección de foco y salto del botón '⏭ Saltar Intro' (v0.74.1)",
+  "versionCode": 88,
+  "versionName": "0.74.3",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.3.apk",
+  "changelog": "• Corrección crítica de bloqueo/ANR al iniciar en Android TV: home() ahora carga recién al terminar el splash screen y las portadas se precargan en segundo plano sin competir con el video de inicio\n• Carriles iniciales limitados para arranque rápido y fluido\n• Incluye la corrección de foco y salto del botón '⏭ Saltar Intro'",
   "mandatory": false
 }
