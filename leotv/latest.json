@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "0.74.4",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.4.apk",
-  "changelog": "• Carga progresiva de Inicio: muestra el menú, Hero y los primeros 3 carruseles al instante (sin pantalla negra de 3s ni bloqueos del control) y carga el resto en tandas de a 3 cada 75ms\n• Incluye todas las mejoras de foco y salto del botón '⏭ Saltar Intro'",
+  "versionCode": 90,
+  "versionName": "0.74.5",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.5.apk",
+  "changelog": "• Arranque instantáneo en Android TV: Home se prepara progresivamente en tandas de a 3 durante el splash (sin pantalla negra de 3s y sin robar foco hasta que termina el video)\n• Controles responsivos desde el primer segundo y corrección completa del botón '⏭ Saltar Intro'",
   "mandatory": false
 }
