@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "0.74.0",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.0.apk",
-  "changelog": "• Nuevo botón '⏭ Saltar Intro' en Series y Anime: detecta tiempos exactos vía AniSkip (y +85s en series generales) para saltar la introducción con un clic\n• Colecciones especiales estilo Kino en '🔍 Buscar y Explorar': Universo Marvel (MCU), Saga Star Wars, Universo DC, Dragon Ball en Orden, Top Tendencias Streaming y Aclamadas por la Crítica\n• Incluye la interfaz renovada de TDTChannels/M3U (v0.73.1), filtros por género y Estrenos 2026 reales",
+  "versionCode": 86,
+  "versionName": "0.74.1",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.1.apk",
+  "changelog": "• Corregido el botón '⏭ Saltar Intro' en Android TV: ahora toma el foco automáticamente, salta la intro al apretar OK (sin pausar el video), se oculta con Atrás y desaparece a los 95s si no hay tiempos de AniSkip\n• Mantiene las colecciones especiales estilo Kino (MCU, Star Wars, DC, Dragon Ball, Tendencias y Aclamadas) e interfaz renovada de TDTChannels/M3U",
   "mandatory": false
 }
