@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "0.74.1",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.1.apk",
-  "changelog": "• Corregido el botón '⏭ Saltar Intro' en Android TV: ahora toma el foco automáticamente, salta la intro al apretar OK (sin pausar el video), se oculta con Atrás y desaparece a los 95s si no hay tiempos de AniSkip\n• Mantiene las colecciones especiales estilo Kino (MCU, Star Wars, DC, Dragon Ball, Tendencias y Aclamadas) e interfaz renovada de TDTChannels/M3U",
+  "versionCode": 87,
+  "versionName": "0.74.2",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.2.apk",
+  "changelog": "• Optimización de arranque en Android TV: difiere la carga de Inicio y precarga de portadas en segundo plano para evitar trabas durante el splash screen\n• Limita los carriles iniciales de Continuar viendo (20) y Favoritos (24) para mayor fluidez en TV\n• Incluye la corrección de foco y salto del botón '⏭ Saltar Intro' (v0.74.1)",
   "mandatory": false
 }
