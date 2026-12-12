@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="06f8fcf8-3b66-571c-bc49-b84c2ac29e89" group-title="General",TV Publica Fueguina
+https://nd106.republicaservers.com/hls/c8094/index.m3u8
+#EXTINF:-1 tvg-id="fb45c530-67cc-527a-9ea0-ea35f013aa51" group-title="General",Uniteve
+https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
+#EXTINF:-1 tvg-id="4bd0b2ec-fbc7-5f81-a74e-e092d286b417" group-title="Animation;Kids",Xtrema Cartoons
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="0d0954da-227e-576a-a547-6ee027f9e4dc" group-title="Religious",Unife TV
+https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
+#EXTINF:-1 tvg-id="2852587b-a1c2-596e-9a50-36f0f8e1702b" group-title="Classic;Movies",Xtrema Cine Clasico
+https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
+#EXTINF:-1 tvg-id="04007b0c-85cc-5e44-83b3-dca6f36e3954" group-title="Movies",Xtrema Accion
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1 tvg-id="0d29bf22-ce55-51d8-865b-f56c922d942f" group-title="General",Canal 2 Mar del Plata
+https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
+#EXTINF:-1 tvg-id="e80c283f-3b76-562c-92fe-6e141f4189c8" group-title="General",Canal 21 TV
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
+#EXTINF:-1 tvg-id="2b3c0eda-db8b-5fdc-9074-532737aa0cfa" group-title="General",Misiones Cuatro
+https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
+#EXTINF:-1 tvg-id="bc6912be-7e93-5572-8afa-dec7e5c5f197" group-title="Music",Más FM 95.9
+https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+#EXTINF:-1 tvg-id="b31fd426-bf90-58e3-bb16-82eddeda028e" group-title="General",Neox TV
+https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
+#EXTINF:-1 tvg-id="4b6af7a4-0079-5ab2-bcf0-e4821704f0b9" group-title="General",Space
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 tvg-id="1b12f7ab-5541-52db-9b63-2529310575cf" group-title="General",RTN (Neuquén)
+https://media.neuquen.gov.ar/rtn/television/media.m3u8
+#EXTINF:-1 tvg-id="dbbe064e-9225-5dcb-b79d-41291a6dd4e6" group-title="General",Canal 79 Villa Maza
+https://streamconex.com:19360/villamaza/villamaza.m3u8
+#EXTINF:-1 tvg-id="14f609ff-a5bf-5dde-8d1d-96ecc492d132" group-title="General",Canal 5 Santa Fe
+https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+#EXTINF:-1 tvg-id="7ea1c3ec-4d97-51d2-96ba-c662f3efbcc1" group-title="General",Radio TV Neuquén
+https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
+#EXTINF:-1 tvg-id="7672188d-8d7f-5207-ad34-5b2925b05ff3" group-title="General",Canal 3 Tacural
+http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
+#EXTINF:-1 tvg-id="c5fd8635-eff7-50ca-a0af-7cf64f74e003" group-title="General",Telefe Internacional
+http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-id="945437bf-8d1d-5114-abd8-61d9ba1aa41c" group-title="Movies;News",Cosmos Tv
+https://canaletaplus.com:3922/live/cosmoslive.m3u8
+#EXTINF:-1 tvg-id="5b33a202-bd81-5643-b78b-02380433c3df" group-title="Religious",TV Maná Argentina
+https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="91138677-0a3d-5d4f-a979-df61225bac30" group-title="General",Canal 4 Jujuy
+https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="cb04be1b-e288-5d83-9798-5b9f2401e7a0" group-title="General",Canal 6 Posadas
+https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
+#EXTINF:-1 tvg-id="40de5e40-4c88-59dc-a279-e9daddee30b9" group-title="General",Correa Radiovision
+https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
