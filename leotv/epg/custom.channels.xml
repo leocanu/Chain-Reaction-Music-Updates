@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Guía base para Leo TV (compatible con iptv-org/epg) -->
+  <channel site="mi.tv" lang="es" xmltv_id="Telefe.ar" site_id="ar#telefe">Telefe</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="ElTrece.ar" site_id="ar#el-trece">El Trece</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="AmericaTV.ar" site_id="ar#america-tv">América TV</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="TN.ar" site_id="ar#todo-noticias">TN</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="C5N.ar" site_id="ar#c5n">C5N</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Canal26.ar" site_id="ar#canal-26">Canal 26</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="ESPN.ar" site_id="ar#espn">ESPN</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="ESPN2.ar" site_id="ar#espn-2">ESPN 2</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="TyCSports.ar" site_id="ar#tyc-sports">TyC Sports</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="TNT.ar" site_id="ar#tnt">TNT</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Space.ar" site_id="ar#space">Space</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Cinemax.ar" site_id="ar#cinemax">Cinemax</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="HBO.ar" site_id="ar#hbo">HBO</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="CartoonNetwork.ar" site_id="ar#cartoon-network">Cartoon Network</channel>
+</channels>
