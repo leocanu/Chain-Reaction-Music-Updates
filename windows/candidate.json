@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "platform": "windows-x64",
-  "version": "0.1.63",
+  "version": "0.1.64",
   "channel": "candidate",
-  "tag": "windows-v0.1.63-rc1",
-  "installerUrl": "https://github.com/leocanu/Chain-Reaction-Music-Updates/releases/download/windows-v0.1.63-rc1/ChainReactionMusic-Setup-0.1.63.exe",
-  "bytes": 198620519,
-  "sha256": "e863af57b525a97cbec24d90a56be3900697abd18d8b8c01a25339c8e6302574"
+  "tag": "windows-v0.1.64-rc1",
+  "installerUrl": "https://github.com/leocanu/Chain-Reaction-Music-Updates/releases/download/windows-v0.1.64-rc1/ChainReactionMusic-Setup-0.1.64.exe",
+  "bytes": 198952656,
+  "sha256": "5532289e934d31a57b6e8de987955434d74e4b3c1fc2ec67ae58ce0e30e6bb02"
 }
