@@ -1,10 +1,10 @@
 {
     "packageName":  "com.chainreactionmusic.android.tv",
-    "versionCode":  46,
-    "versionName":  "0.1.0-tv-beta1-r30",
+    "versionCode":  49,
+    "versionName":  "0.1.0-tv-beta1-r33",
     "minSdk":  26,
-    "bytes":  14500650,
-    "sha256":  "954419bd8b69492140a817951482a3de0bb2174d1203d81187ba80c23b63e4df",
-    "url":  "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/tv/ChainReactionMusic-TV-0.1.0-beta1-r30-v46.apk",
-    "notes":  "Inicio con superficies mejor definidas y acceso a Matecito para apoyar el proyecto. Incluye mejoras anteriores de cuenta, historial y reproductor. Instalar encima para conservar los datos."
+    "bytes":  14502462,
+    "sha256":  "4196c9423b2649308c5d094d1e35f24ca8eb5ff2d15fb870f68aba4302c604fe",
+    "url":  "https://github.com/leocanu/Chain-Reaction-Music-Updates/releases/download/android-tv-r33/ChainReactionMusic-TV-0.1.0-beta1-r33-v49.apk",
+    "notes":  "Búsqueda prioritaria en YouTube Music y normalización mejorada de títulos para listas y canciones. Instalar encima para conservar tus datos."
 }
