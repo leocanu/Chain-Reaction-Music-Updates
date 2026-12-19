@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.7.apk",
-  "versionName": "0.74.7",
-  "versionCode": 92,
-  "mandatory": false,
-  "changelog": "- Arranque instantaneo en TV: splash saltable desde 250ms y carga progresiva de carruseles (2 iniciales + tandas escalonadas).\n- TV en Vivo: agregadas listas LeoPulse Master y Argentina desde GitHub + Buscador Global en todas las listas.\n- Deportes: agregado canal Eventos Deportivos HD (7050)."
+  "versionCode": 93,
+  "versionName": "0.74.8",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.8.apk",
+  "changelog": "• DNS (DoH) y Proxy (HTTP/SOCKS5) configurables en Ajustes con prueba de conexión\n• Nuevos resolvers de respaldo TMDB (Vidsrc y 2Embed) + espejos actualizados (pelisflix1.link, VidHide, UPNS)\n• Nuevos carruseles: Telenovelas (Telemundo/Televisa), Sagas (Marvel, DC, Star Wars, Harry Potter) y Retro TV Clásicas\n• Barra de opciones del reproductor (Audio, Subtítulos, Servidor) movida arriba para navegar la línea de tiempo con Abajo",
+  "mandatory": false
 }
