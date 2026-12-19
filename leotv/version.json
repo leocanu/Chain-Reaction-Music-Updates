@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "0.74.9",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.9.apk",
-  "changelog": "• Inicio fluido estilo Netflix: carga solo los primeros 3 carruseles al abrir y los demás bajo demanda al bajar con el scroll (sin trabar el control)\n• Protección de foco en carruseles para evitar saltos mientras navegás\n• Incluye DNS (DoH), Proxy, Vidsrc/2Embed, Telenovelas/Sagas/Retro TV y barra superior en el reproductor",
+  "versionCode": 95,
+  "versionName": "0.74.10",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.10.apk",
+  "changelog": "• Navegación mucho más fluida con conexión lenta: eliminadas consultas de rating por tarjeta en el inicio, debounce de 180ms en el Hero y timeouts de imágenes más cortos\n• Efecto pulso/respiración en portadas mientras cargan (estilo Chain Reaction Music)\n• Tapas reales corregidas en Retro TV (El Zorro, Knight Rider, Brigada A, MacGyver, ALF, Súper Agente 86, Sledge Hammer, etc.)\n• Nuevo carrusel de Sagas Famosas de Anime y Kids (Dragon Ball Z, Naruto, One Piece, Saint Seiya, Pokémon, Toy Story, Shrek, Kung Fu Panda)",
   "mandatory": false
 }
