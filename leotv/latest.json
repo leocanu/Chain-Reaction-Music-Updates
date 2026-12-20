@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "0.74.10",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.10.apk",
-  "changelog": "• Navegación mucho más fluida con conexión lenta: eliminadas consultas de rating por tarjeta en el inicio, debounce de 180ms en el Hero y timeouts de imágenes más cortos\n• Efecto pulso/respiración en portadas mientras cargan (estilo Chain Reaction Music)\n• Tapas reales corregidas en Retro TV (El Zorro, Knight Rider, Brigada A, MacGyver, ALF, Súper Agente 86, Sledge Hammer, etc.)\n• Nuevo carrusel de Sagas Famosas de Anime y Kids (Dragon Ball Z, Naruto, One Piece, Saint Seiya, Pokémon, Toy Story, Shrek, Kung Fu Panda)",
+  "versionCode": 96,
+  "versionName": "0.74.11",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.11.apk",
+  "changelog": "• Retro TV ampliado en 'Ver todo': 38 clásicos (series retro como Hechizada, Ingalls, Bonanza, Hulk, Mujer Maravilla, Miami Vice, Magnum, Baywatch, Xena + dibujos retro como He-Man, ThunderCats, Mazinger Z, Robotech, Scooby-Doo, Tom y Jerry, Picapiedra, Supersónicos)\n• Respaldo mejorado en YouTube+ para episodios de novelas y clásicos (busca 'capitulo X español' y permite elegir entre los primeros 6 resultados)",
   "mandatory": false
 }
