@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "0.74.12",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.12.apk",
-  "changelog": "• TV en Vivo: LeoPulse Master, LeoPulse Argentina, TDTChannels y Free-TV ahora cargan directo dentro del estudio de TV sin salir de pantalla, y el zapping Arriba/Abajo en pantalla completa se mantiene dentro de la misma lista\n• Retro TV ampliado con Terence Hill & Bud Spencer, Manimal, V: Invasión Extraterrestre, B.J. y el Oso y Galáctica (1978)\n• Nuevo visor y exportador de Logs de Diagnóstico/Cuelgues (ANR Watchdog) en Ajustes → Logs de Errores y Cuelgues (guarda en Descargas o abre servidor Wi-Fi local para bajarlo desde PC/celular)",
+  "versionCode": 98,
+  "versionName": "0.74.13",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.13.apk",
+  "changelog": "• Retro TV completo (76 clásicos en 3 páginas): El Hombre Nuclear, La Mujer Biónica, Lobo del Aire, El Halcón Callejero, Kojak, CHiPs, Automan, Los Dukes de Hazzard, Star Trek, Perdidos en el Espacio, El Túnel del Tiempo, Buck Rogers, La Dimensión Desconocida, Blanco y Negro, Quién Manda a Quién, Tres por Tres, Locos Addams, Familia Monster, El Chavo del 8, Chapulín Colorado, Voltron, Transformers G1, G.I. Joe, Halcones Galácticos, Los Pitufos, Don Gato, Oso Yogui, Capitán Futuro, Candy Candy y más",
   "mandatory": false
 }
