@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "0.74.11",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.11.apk",
-  "changelog": "• Retro TV ampliado en 'Ver todo': 38 clásicos (series retro como Hechizada, Ingalls, Bonanza, Hulk, Mujer Maravilla, Miami Vice, Magnum, Baywatch, Xena + dibujos retro como He-Man, ThunderCats, Mazinger Z, Robotech, Scooby-Doo, Tom y Jerry, Picapiedra, Supersónicos)\n• Respaldo mejorado en YouTube+ para episodios de novelas y clásicos (busca 'capitulo X español' y permite elegir entre los primeros 6 resultados)",
+  "versionCode": 97,
+  "versionName": "0.74.12",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.12.apk",
+  "changelog": "• TV en Vivo: LeoPulse Master, LeoPulse Argentina, TDTChannels y Free-TV ahora cargan directo dentro del estudio de TV sin salir de pantalla, y el zapping Arriba/Abajo en pantalla completa se mantiene dentro de la misma lista\n• Retro TV ampliado con Terence Hill & Bud Spencer, Manimal, V: Invasión Extraterrestre, B.J. y el Oso y Galáctica (1978)\n• Nuevo visor y exportador de Logs de Diagnóstico/Cuelgues (ANR Watchdog) en Ajustes → Logs de Errores y Cuelgues (guarda en Descargas o abre servidor Wi-Fi local para bajarlo desde PC/celular)",
   "mandatory": false
 }
