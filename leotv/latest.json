@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "0.74.15",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.15.apk",
-  "changelog": "• Nueva sección 🎄 Especial Navidad (24 clásicos y estrenos navideños)\n• Nueva sección 🎞️ 100 Películas Que Tenés Que Ver Antes de Morir (100 clásicos imprescindibles en 3 páginas)\n• Nueva sección 🇦🇷 Cine Argentino de Todos los Tiempos (44 películas argentinas en 2 páginas)",
+  "versionCode": 101,
+  "versionName": "0.74.16",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.16.apk",
+  "changelog": "• Auto-descubrimiento de listas LeoPulse en TV en Vivo: cualquier lista .m3u / .m3u8 que subas desde LeoPulse a leotv/listas/ en GitHub aparece automáticamente en el menú lateral de TV en Vivo (ej. playlist(10).m3u) sin volver a actualizar la app",
   "mandatory": false
 }
