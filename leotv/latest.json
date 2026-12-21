@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "0.74.13",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.13.apk",
-  "changelog": "• Retro TV completo (76 clásicos en 3 páginas): El Hombre Nuclear, La Mujer Biónica, Lobo del Aire, El Halcón Callejero, Kojak, CHiPs, Automan, Los Dukes de Hazzard, Star Trek, Perdidos en el Espacio, El Túnel del Tiempo, Buck Rogers, La Dimensión Desconocida, Blanco y Negro, Quién Manda a Quién, Tres por Tres, Locos Addams, Familia Monster, El Chavo del 8, Chapulín Colorado, Voltron, Transformers G1, G.I. Joe, Halcones Galácticos, Los Pitufos, Don Gato, Oso Yogui, Capitán Futuro, Candy Candy y más",
+  "versionCode": 99,
+  "versionName": "0.74.14",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.14.apk",
+  "changelog": "• Corregida mezcla de títulos/tapas similares (ej. 'La Doña' 2016 vs 'María Félix: La Doña' 2022): coincidencia estricta por longitud y año en isTitleMatch y resolveTmdbTvId\n• Agregadas ambas por separado con sus tapas reales en Telenovelas: 'María Félix: La Doña (ViX, 2022)' y 'La Doña (Telemundo · Aracely Arámbula, 2016)'",
   "mandatory": false
 }
