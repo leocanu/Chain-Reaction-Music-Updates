@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "0.74.14",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.14.apk",
-  "changelog": "• Corregida mezcla de títulos/tapas similares (ej. 'La Doña' 2016 vs 'María Félix: La Doña' 2022): coincidencia estricta por longitud y año en isTitleMatch y resolveTmdbTvId\n• Agregadas ambas por separado con sus tapas reales en Telenovelas: 'María Félix: La Doña (ViX, 2022)' y 'La Doña (Telemundo · Aracely Arámbula, 2016)'",
+  "versionCode": 100,
+  "versionName": "0.74.15",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.15.apk",
+  "changelog": "• Nueva sección 🎄 Especial Navidad (24 clásicos y estrenos navideños)\n• Nueva sección 🎞️ 100 Películas Que Tenés Que Ver Antes de Morir (100 clásicos imprescindibles en 3 páginas)\n• Nueva sección 🇦🇷 Cine Argentino de Todos los Tiempos (44 películas argentinas en 2 páginas)",
   "mandatory": false
 }
