@@ -1,0 +1,83 @@
+#EXTM3U
+#EXTINF:-1 group-title="TV",A&E HD
+http://181.224.200.5:2277/play/a01e/index.m3u8
+#EXTINF:-1 group-title="TV",ATV
+http://181.224.200.5:2277/play/3232/index.m3u8
+#EXTINF:-1 group-title="TV",AXN HD
+http://181.224.200.5:2277/play/a01h/index.m3u8
+#EXTINF:-1 group-title="TV",America TV HD
+http://181.224.200.5:2277/play/a0dc/index.m3u8
+#EXTINF:-1 group-title="TV",Animal Planet HD
+http://181.224.200.5:2277/play/a00r/index.m3u8
+#EXTINF:-1 group-title="TV",Cinecanal HD
+http://181.224.200.5:2277/play/a013/index.m3u8
+#EXTINF:-1 group-title="TV",De Pelicula
+http://181.224.200.5:2277/play/a0d1/index.m3u8
+#EXTINF:-1 group-title="TV",Discovery Channel  HD
+http://181.224.200.5:2277/play/a00t/index.m3u8
+#EXTINF:-1 group-title="TV",Discovery Theater HD
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+#EXTINF:-1 group-title="TV",Disney HD
+http://181.224.200.5:2277/play/a014/index.m3u8
+#EXTINF:-1 group-title="TV",Disney Jr.
+http://181.224.200.5:2277/play/a0dm/index.m3u8
+#EXTINF:-1 group-title="TV",ESPN 2 HD
+http://181.224.200.5:2277/play/a02c/index.m3u8
+#EXTINF:-1 group-title="TV",ESPN 4HD
+http://181.224.200.5:2277/play/a02o/index.m3u8
+#EXTINF:-1 group-title="TV",ESPN 7 HD
+http://181.224.200.5:2277/play/a02l/index.m3u8
+#EXTINF:-1 group-title="TV",ESPN HD
+http://181.224.200.5:2277/play/aa07/index.m3u8
+#EXTINF:-1 group-title="TV",FX HD
+http://181.224.200.5:2277/play/a011/index.m3u8
+#EXTINF:-1 group-title="TV",Global
+http://181.224.200.5:2277/play/a0co/index.m3u8
+#EXTINF:-1 group-title="TV",Golden Edge
+http://181.224.200.5:2277/play/a0bd/index.m3u8
+#EXTINF:-1 group-title="TV",Golden HD
+http://181.224.200.5:2277/play/a0do/index.m3u8
+#EXTINF:-1 group-title="TV",History 2
+http://181.224.200.5:2277/play/a01b/index.m3u8
+#EXTINF:-1 group-title="TV",History Channel HD
+http://181.224.200.5:2277/play/a02b/index.m3u8
+#EXTINF:-1 group-title="TV",Home & Health HD
+http://181.224.200.5:2277/play/a00p/index.m3u8
+#EXTINF:-1 group-title="TV",ID HD
+http://181.224.200.5:2277/play/a00m/index.m3u8
+#EXTINF:-1 group-title="TV",LOVE NATURE
+http://181.224.200.5:2277/play/a036/index.m3u8
+#EXTINF:-1 group-title="TV",Las Estrellas HD
+http://181.224.200.5:2277/play/a00s/index.m3u8
+#EXTINF:-1 group-title="TV",Latina HD
+http://181.224.200.5:2277/play/a431/index.m3u8
+#EXTINF:-1 group-title="TV",NTN24
+http://181.224.200.5:2277/play/a026/index.m3u8
+#EXTINF:-1 group-title="TV",Nat Geo HD
+http://181.224.200.5:2277/play/a012/index.m3u8
+#EXTINF:-1 group-title="TV",Nat Geo HD
+http://181.224.200.5:2277/play/5684/index.m3u8
+#EXTINF:-1 group-title="TV",Nickelodeon HD
+http://181.224.200.5:2277/play/a0bm/index.m3u8
+#EXTINF:-1 group-title="TV",Panamericana
+http://181.224.200.5:2277/play/kkio/index.m3u8
+#EXTINF:-1 group-title="TV",Paramount HD
+http://181.224.200.5:2277/play/a0df/index.m3u8
+#EXTINF:-1 group-title="TV",Pasiones HD
+http://181.224.200.5:2277/play/4324/index.m3u8
+#EXTINF:-1 group-title="TV",RPP
+http://181.224.200.5:2277/play/a04b/index.m3u8
+#EXTINF:-1 group-title="TV",Sony HD
+http://181.224.200.5:2277/play/a01f/index.m3u8
+#EXTINF:-1 group-title="TV",Star Channel HD
+http://181.224.200.5:2277/play/a00z/index.m3u8
+#EXTINF:-1 group-title="TV",Studio Universal HD
+http://181.224.200.5:2277/play/a01j/index.m3u8
+#EXTINF:-1 group-title="TV",TV Perœ
+http://181.224.200.5:2277/play/a0dx/index.m3u8
+#EXTINF:-1 group-title="TV",Telemundo
+http://181.224.200.5:2277/play/a01q/index.m3u8
+#EXTINF:-1 group-title="TV",Tlnovelas
+http://181.224.200.5:2277/play/a0d0/index.m3u8
+#EXTINF:-1 group-title="TV",Warner Channel HD
+http://181.224.200.5:2277/play/a01g/index.m3u8
