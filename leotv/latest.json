@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "0.74.16",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.16.apk",
-  "changelog": "• Auto-descubrimiento de listas LeoPulse en TV en Vivo: cualquier lista .m3u / .m3u8 que subas desde LeoPulse a leotv/listas/ en GitHub aparece automáticamente en el menú lateral de TV en Vivo (ej. playlist(10).m3u) sin volver a actualizar la app",
+  "versionCode": 102,
+  "versionName": "0.74.17",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.17.apk",
+  "changelog": "• Estrenos actualizados: combinación en vivo con LaMovie y TMDB (en cartelera y tendencias) para no perder ningún estreno\n• Nuevos carruseles clásicos: Cine Western y Artes Marciales\n• TV Retro ampliado con dibujos animados clásicos (El Pulpo Manotas, La Hormiga Atómica, Los Osos Perezosos, Los Autos Locos, El Inspector Ardilla y más), series renombradas y películas clásicas\n• Corrección estricta de portadas por título y año (Los Tres Chiflados y todo el catálogo retro con tapas verificadas)",
   "mandatory": false
 }
