@@ -2,6 +2,6 @@
   "versionCode": 104,
   "versionName": "0.74.19",
   "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.19.apk",
-  "changelog": "• Catálogos de estrenos combinados en paralelo (TMDB + CineHax + SoloLatino)\n• Destacados dinámicos con estrenos y tendencias reales\n• Filtros por calificaciones (⭐ 8.0+, 7.0+, 6.0+, Mejor calificadas)\n• Nuevo apartado Cine de Oro (1927-1962) con filtros por Argentina, México, Hollywood y Mundial\n• Sagas populares dentro de Películas y Artes Marciales con filtros por país\n• Corrección de reparto en películas de TMDB y botón Revisar/Avisar con acumulación en GitHub/Git",
+  "changelog": "• Nuevo loader visual animado al abrir catálogos en cuadrícula\n• Cine Argentino ampliado: 60 clásicos con portadas precargadas + descubrimiento continuo en TMDB (hasta ~200 películas argentinas)",
   "mandatory": false
 }
