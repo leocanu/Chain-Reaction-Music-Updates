@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "0.74.17",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.17.apk",
-  "changelog": "• Estrenos actualizados: combinación en vivo con LaMovie y TMDB (en cartelera y tendencias) para no perder ningún estreno\n• Nuevos carruseles clásicos: Cine Western y Artes Marciales\n• TV Retro ampliado con dibujos animados clásicos (El Pulpo Manotas, La Hormiga Atómica, Los Osos Perezosos, Los Autos Locos, El Inspector Ardilla y más), series renombradas y películas clásicas\n• Corrección estricta de portadas por título y año (Los Tres Chiflados y todo el catálogo retro con tapas verificadas)",
+  "versionCode": 103,
+  "versionName": "0.74.18",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.18.apk",
+  "changelog": "• Corrección de estabilidad y memoria en '100 Películas Que Tenés Que Ver Antes de Morir' (paginación de 20 en 20, portadas TMDB precargadas y caché optimizado para Android TV)",
   "mandatory": false
 }
