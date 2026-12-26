@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "0.74.19",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.19.apk",
-  "changelog": "• Nuevo loader visual animado al abrir catálogos en cuadrícula\n• Cine Argentino ampliado: 60 clásicos con portadas precargadas + descubrimiento continuo en TMDB (hasta ~200 películas argentinas)",
+  "versionCode": 106,
+  "versionName": "0.74.21",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.21.apk",
+  "changelog": "• Búsqueda por actor o actriz en TMDB (fichas de actores y filmografía completa)\n• Corrección masiva de 84 portadas rotas (Rambo, Cine Turco, Cine de Oro, Artes Marciales, Cine Coreano, Telenovelas)\n• Caché persistente de URLs de portadas en disco para no volver a buscarlas\n• V: Invasión Extraterrestre abre correctamente su ficha 1983 y Cine de Oro ampliado en TMDB\n• Optimización de memoria y hilos de carga para evitar reinicios en TV Box",
   "mandatory": false
 }
