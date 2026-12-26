@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "0.74.21",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.21.apk",
-  "changelog": "• Búsqueda por actor o actriz en TMDB (fichas de actores y filmografía completa)\n• Corrección masiva de 84 portadas rotas (Rambo, Cine Turco, Cine de Oro, Artes Marciales, Cine Coreano, Telenovelas)\n• Caché persistente de URLs de portadas en disco para no volver a buscarlas\n• V: Invasión Extraterrestre abre correctamente su ficha 1983 y Cine de Oro ampliado en TMDB\n• Optimización de memoria y hilos de carga para evitar reinicios en TV Box",
+  "versionCode": 107,
+  "versionName": "0.74.22",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.22.apk",
+  "changelog": "• Sinopsis siempre priorizada en español al abrir cualquier título (TMDB es-MX / es-ES / Wikipedia ES, con respaldo si solo existe en inglés)\n• Más proveedores de respaldo para series y novelas turcas (LaMovie, SeriesMetro, Seriesflix, Vidsrc)",
   "mandatory": false
 }
