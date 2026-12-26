@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "0.74.23",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.23.apk",
-  "changelog": "• 'Elegir servidor' ahora verifica en vivo qué servidores tienen realmente el título (✓ Disponible / ✗ No encontrado) e incluye LaMovie, SeriesMetro y Vidsrc",
+  "versionCode": 109,
+  "versionName": "0.74.24",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.24.apk",
+  "changelog": "• Filtrado 'Detective por error' del carrusel y grilla de Series Turcas",
   "mandatory": false
 }
