@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "0.74.25",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.25.apk",
-  "changelog": "• Filtrado 'El ritual maldito', 'Bad Cat' y películas sueltas del carrusel de Novelas y Series Turcas",
+  "versionCode": 111,
+  "versionName": "0.74.26",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.26.apk",
+  "changelog": "• Control parental estricto en IPTV y listas M3U personalizadas: oculta canales XXX (Venus, Playboy, Hustler, Brazzers, Penthouse, +18, etc.) mientras el filtro con PIN está activo\n• Nueva opción '⚙️ Señales' en TV en Vivo para tildar o destildar qué canales querés que aparezcan",
   "mandatory": false
 }
