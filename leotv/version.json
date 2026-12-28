@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "0.74.27",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.27.apk",
-  "changelog": "• Arranque y carruseles más fluidos con loader visible en Inicio\n• Grilla de categorías migrada a RecyclerView (evita cierres al navegar muchos títulos)\n• Carga perezosa en Películas y Series (evita cierres al entrar en Cine)\n• Cine de Oro: tapas corregidas (Las Aguas Bajan Turbias, Dios se lo Pague) y catálogos ampliados de Oro Argentino y Mexicano\n• Calificaciones precargadas en memoria sin trabar el inicio",
+  "versionCode": 113,
+  "versionName": "0.74.28",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.28.apk",
+  "changelog": "• Respaldo automático en YouTube+ para películas (especialmente Cine de Oro y clásicos) cuando no hay fuentes en servidores web",
   "mandatory": false
 }
