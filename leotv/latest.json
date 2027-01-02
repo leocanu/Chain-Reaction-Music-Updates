@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "0.74.28",
-  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.28.apk",
-  "changelog": "• Respaldo automático en YouTube+ para películas (especialmente Cine de Oro y clásicos) cuando no hay fuentes en servidores web",
+  "versionCode": 114,
+  "versionName": "0.74.29",
+  "apkUrl": "https://raw.githubusercontent.com/leocanu/Chain-Reaction-Music-Updates/main/leotv/LeoTV-v0.74.29.apk",
+  "changelog": "• 20 nuevas series clásicas de Hanna-Barbera (El Desafío de los GoBots, Los Súper Amigos, SWAT Kats, Dinamita, Speed Buggy, Los Snorkels y más)\n• Paginación completa de capítulos (>25) y botón '+ 25 caps.' en fichas de series\n• Estrenos verificados con fuentes reales disponibles antes de mostrarse\n• Nuevo gestor '📋 Listas' en TV en vivo para activar, desactivar, agregar o borrar listas IPTV",
   "mandatory": false
 }
